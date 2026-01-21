@@ -1,5 +1,5 @@
 ## Notes
-- Uses Ollama for local LLM inference
+- Used Ollama for local LLM inference
 - Default model: tinyllama (fast CPU-friendly)
 - Larger models (llama2, mistral) may be slow on CPU systems
 
@@ -19,7 +19,3 @@ A simple AI application that summarizes text using a locally running LLM via Oll
    uvicorn backend.main:app --reload
 3. Start frontend:
    streamlit run frontend/app.py
-
-## Notes
-- Uses Ollama for local LLM inference
-- tinyllama is used for fast CPU-friendly responses
